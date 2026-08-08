@@ -5,7 +5,14 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        body: 'poppins, sans-serif',
+        sans: 'poppins, sans-serif',
+        heading: 'Merriweather, serif',
+
+      },
       colors: {
+
         primary: {
   '50': '#f1fcfa',
   '100': '#cff8ef',
@@ -35,6 +42,5 @@ module.exports = {
         },
       },
     },
-  },
   plugins: [],
-}
+  }
