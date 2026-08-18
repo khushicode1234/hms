@@ -13,9 +13,11 @@ const ProfileMenu = () => {
   return (
     <Menu shadow="md" width={200}>
       <Menu.Target>
-    
+        <div className='flex items-center gap-3' style={{ cursor: 'pointer' }}>
+          <span>Khushi</span>
+          <img src="/avatar.png" alt="its me" className="w-8 h-8 rounded-full" />
+        </div>
       </Menu.Target>
-
       <Menu.Dropdown>
         <Menu.Label>Application</Menu.Label>
 
